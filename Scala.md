@@ -6,15 +6,19 @@
 ## setup scalas
 ```bash
 vi scalas
+```
+
 ```bash
 #!/bin/sh
 java -Dsbt.main.class=sbt.ScriptMain \
      -Dsbt.boot.directory=/home/user/.sbt/boot \
      -jar sbt-launch.jar "$@"
 ```
+
 ```bash
 chmod a+x scalas
 ```
+
 In the script put:
 ```bash
 #!/usr/bin/env scalas
