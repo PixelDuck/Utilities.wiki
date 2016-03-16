@@ -4,7 +4,7 @@ git fetch origin develop:develop
 ```
 Pick some files on a branch to the local working copy (no commit)
 ```
-git ls-tree -r --name-only <branch_name>
+git diff-tree --no-commit-id --name-only -r <branch_name>
 git checkout <branch_name> -- file1 file2
 ```
 Put changes in a stash
